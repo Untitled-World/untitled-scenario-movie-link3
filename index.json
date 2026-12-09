@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-scenario-movie-link3",
+  "kind": "scenario",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-09T01:55:40.423668+00:00",
+  "bundleCount": 6,
+  "fileCount": 12,
+  "totalBytes": 62018844,
+  "files": [
+    {
+      "path": "scenario/movie/link3_sapling/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/link3_sapling",
+      "sha256": "5f6dd253df965090ae7778b4e0e369764c7f37c15e79f9df530b6a07c055cd17",
+      "size": 1068,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_sapling/link3_sapling.mp4",
+      "bundleName": "scenario/movie/link3_sapling",
+      "sha256": "eb250077c9e6ee8bbdcd6dc8ebb89eb660078c99654127281c6bbd002f0bea4e",
+      "size": 21919328,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team01_ed/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/link3_team01_ed",
+      "sha256": "1c5580e76bb53c68de045834841919eca9567173efa34e137dd1fc35e30ad1b6",
+      "size": 920,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team01_ed/link3_team01_ed.mp4",
+      "bundleName": "scenario/movie/link3_team01_ed",
+      "sha256": "0c2cc2ca42889ad83cce4627c22b30955c932622e4cb7475cf3876565e4c7a79",
+      "size": 6035322,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team02_ed/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/link3_team02_ed",
+      "sha256": "7c44a0763a52b67f1f0373deed612ed37cb31690dffb422b24576fab62f6e1d6",
+      "size": 667,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team02_ed/link3_team02_ed.mp4",
+      "bundleName": "scenario/movie/link3_team02_ed",
+      "sha256": "d2af846bbb61d4db304b7a0b7c6463e1730fc3003267c4f6ffe434baa94232e4",
+      "size": 7244305,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team03_ed/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/link3_team03_ed",
+      "sha256": "befb57e6d728f67a92032603e7208b37da71c0680e29f2ecf12846894086b060",
+      "size": 667,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team03_ed/link3_team03_ed.mp4",
+      "bundleName": "scenario/movie/link3_team03_ed",
+      "sha256": "fab396a46a88791af3dae8ad11cbbb1f951d62c19455467b685e40e6384dba82",
+      "size": 7059149,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team04_ed/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/link3_team04_ed",
+      "sha256": "5b8b7638026a9c2c796ee3fa0e5dbb7bd9b5f48d3a3ec7dc8889c36c6b77687d",
+      "size": 667,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team04_ed/link3_team04_ed.mp4",
+      "bundleName": "scenario/movie/link3_team04_ed",
+      "sha256": "d79973e42641e987c92f9d4911e2893864c90a8cdd5b5779e631f2cd5cda5338",
+      "size": 7351810,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team05_ed/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/link3_team05_ed",
+      "sha256": "7057bcec33d2891a9b28703fa55602328fae9638ef3846817827391e21fafe7e",
+      "size": 752,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/link3_team05_ed/link3_team05_ed.mp4",
+      "bundleName": "scenario/movie/link3_team05_ed",
+      "sha256": "9721aac81813c45889e5c20cf2e83d0521540937639a0124512050a15d90394c",
+      "size": 12404189,
+      "width": null,
+      "height": null
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/scenario/movie/link3_sapling",
+      "bundleName": "scenario/movie/link3_sapling",
+      "sha256": "6b4720ca66e46a4d2950f3df3d7783a180083c89dc2acb23816672b371035c11",
+      "size": 19836395
+    },
+    {
+      "path": "bundles/scenario/movie/link3_team01_ed",
+      "bundleName": "scenario/movie/link3_team01_ed",
+      "sha256": "cc1af2bfd6a8af16589bccc57db9bf52c02736a961a29285834b3bcd936cda4f",
+      "size": 14846926
+    },
+    {
+      "path": "bundles/scenario/movie/link3_team02_ed",
+      "bundleName": "scenario/movie/link3_team02_ed",
+      "sha256": "290abbad8caf8b0590a5d16ded6e8d119149ecba6637f694b25ef19c7ab15351",
+      "size": 8338150
+    },
+    {
+      "path": "bundles/scenario/movie/link3_team03_ed",
+      "bundleName": "scenario/movie/link3_team03_ed",
+      "sha256": "756a7b100fd0e8a3a50c7175b24b7c87050a751125f15de7234f7129da475ba2",
+      "size": 8256824
+    },
+    {
+      "path": "bundles/scenario/movie/link3_team04_ed",
+      "bundleName": "scenario/movie/link3_team04_ed",
+      "sha256": "92e2bef39bcb1a88234c12ce87e4996a9581dd6b1b3087616c0b119090b7f731",
+      "size": 8447776
+    },
+    {
+      "path": "bundles/scenario/movie/link3_team05_ed",
+      "bundleName": "scenario/movie/link3_team05_ed",
+      "sha256": "991d0004f58f5030d13c2ab6548588fbba6b1440f69c7aaaadc611a60b56ddd3",
+      "size": 10841277
+    }
+  ],
+  "bundleBytes": 70567348
+}
